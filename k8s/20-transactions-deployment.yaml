@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: transactions
-          image: ghcr.io/rrc-sp2025-omaxwell/module_6_part3-transactions-transactions:49c4a76234fe9bf1e65256e774689af53f28de59
+          image: ghcr.io/rrc-sp2025-omaxwell/module_6_part3-transactions-transactions:0062d5629613ec759ce0d9a6de98664b9121e6eb
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
